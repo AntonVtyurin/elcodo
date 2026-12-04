@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Clean-param: obj&room&mode /
+Sitemap: https://elcodo.ru/sitemap.xml
