@@ -1,0 +1,8 @@
+User-agent: Yandex
+Allow: /
+Clean-param: obj&room&mode /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://elcodo.ru/sitemap.xml
